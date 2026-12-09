@@ -1,3 +1,5 @@
+DEPRECATED - This repository has been archived and is no longer maintained. The code is provided for historical reference and may contain unpatched or unknown vulnerabilities. It should not be used in production systems.
+
 #####################################################################################
 ### VCPy.v1.0: Results and description published in Seltzer et al. 2021, ACP
 #####################################################################################
